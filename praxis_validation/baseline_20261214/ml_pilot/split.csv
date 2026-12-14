@@ -1,0 +1,13 @@
+id,contract,group,partition
+G01,gcd,G01,train
+G02,gcd,G02,train
+GX01,gcd,GX01,test
+GX02,gcd,GX02,test
+MT01,membership,MT01,train
+MT03,membership,MT03,test
+MT04,membership,MT04,test
+MX02,membership,MT01,train
+S01,sorting,S01,train
+ST01,sorting,ST01,train
+SX01,sorting,SX01,test
+SX03,sorting,SX03,test

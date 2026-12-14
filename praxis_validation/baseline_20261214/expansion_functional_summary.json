@@ -1,0 +1,87 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "contracts_sha256": "ce88899c47ba82b4c87241937c14d83fcc721e4ade3e38af0bdec8b88bcecb55",
+  "results": [
+    {
+      "segment_id": "SX01",
+      "sha256": "5acab01c930a877b76874406fdda47ee039e4708acc40c87777a0eaff06e4890",
+      "commit": "23a7390bc54c49b376edc899373d7409eab748b4",
+      "contract": "sorting",
+      "repo": "LucasPilla/Sorting-Algorithms-Visualizer",
+      "path": "src/algorithms/mergeSort.py",
+      "license": "MIT",
+      "functions": [
+        "mergeSort",
+        "merge"
+      ],
+      "passed": 107,
+      "total": 107,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "SX03",
+      "sha256": "42961328170189457c8c94f6a39c27d2a6fa4b4b433c87574ec6b3e07f408213",
+      "commit": "9d87456507c746f2fecdfff02707ee04085bb531",
+      "contract": "sorting",
+      "repo": "cortesi/sortvis",
+      "path": "libsortvis/algos/mergesort.py",
+      "license": "MIT",
+      "functions": [
+        "mergesort"
+      ],
+      "passed": 107,
+      "total": 107,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "MX02",
+      "sha256": "b10775041ab8fd11cd6020020f87ad8dd6e87ec95d648330d7dc2a2baf546ca8",
+      "commit": "e6e83a82577775cd6cf271e8a4f554befe64c455",
+      "contract": "membership",
+      "repo": "rogercoding/Linear-Search",
+      "path": "linearsearch.py",
+      "license": "MIT",
+      "functions": [
+        "linear_search"
+      ],
+      "passed": 105,
+      "total": 105,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "GX01",
+      "sha256": "4cfac8c5462666a761cae116c881aae021460fb435380379eec15ef9bd829e4c",
+      "commit": "892bcc0189c97f77c231faae8b6401d76864f1b9",
+      "contract": "gcd",
+      "repo": "NitroBrain/gcd-calculator",
+      "path": "src/gcd_calculator/gcd.py",
+      "license": "MIT",
+      "functions": [
+        "gcd"
+      ],
+      "passed": 106,
+      "total": 106,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "GX02",
+      "sha256": "7a198776be1fe11392b68e07955e0c9f5816c1677e5b415da9072a0e1be39275",
+      "commit": "05855f73934727eb7707185cc75ef380738e768a",
+      "contract": "gcd",
+      "repo": "lapets/egcd",
+      "path": "src/egcd/egcd.py",
+      "license": "MIT",
+      "functions": [
+        "egcd"
+      ],
+      "passed": 106,
+      "total": 106,
+      "errors": 0,
+      "status": "contract_pass"
+    }
+  ]
+}

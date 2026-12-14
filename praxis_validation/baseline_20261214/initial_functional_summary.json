@@ -1,0 +1,49 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "results": [
+    {
+      "segment_id": "S01",
+      "contract": "sorting",
+      "commit": "d61c172239fce11d93dcbb968839bf6366b40ad1",
+      "sha256": "b19f80769f26c6f4d0b8084069f81558cbe0e6af8013f65d3ece2e973f2e5ccc",
+      "function": "quicksort",
+      "passed": 107,
+      "total": 107,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "G01",
+      "contract": "gcd",
+      "commit": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
+      "sha256": "c9b11d7bf05beb6c48348002c6ff2c8fe12da252da80dd3345b6b32b83221e5d",
+      "function": "greatest_common_divisor",
+      "passed": 106,
+      "total": 106,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "G02",
+      "contract": "gcd",
+      "commit": "bd1d152f9ec7331c69be662831610b003b10fc7a",
+      "sha256": "d5b2da91c9f75144cdef4ce90eb04f191f32ec764ce7dcffb469d20be955848c",
+      "function": "gcd",
+      "passed": 106,
+      "total": 106,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "M02",
+      "contract": "membership",
+      "commit": "0149df2fdb4fe1429d9ea33ce3bfa91521713154",
+      "sha256": "0876b32235de44ce301e10d3e03f30049099683bc1efeb4852fae75467c33ca3",
+      "function": "binarySearch",
+      "passed": 85,
+      "total": 105,
+      "errors": 20,
+      "status": "contract_failed"
+    }
+  ]
+}

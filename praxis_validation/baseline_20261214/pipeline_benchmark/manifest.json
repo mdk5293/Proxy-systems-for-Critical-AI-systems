@@ -1,0 +1,35 @@
+{
+  "python": "3.12.10",
+  "sklearn": "1.10.0",
+  "numpy": "2.3.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+  "repeats": 30,
+  "train_fit_ms": 263.3151,
+  "train_ids": [
+    "G01",
+    "G02",
+    "MT01",
+    "MX02",
+    "S01",
+    "ST01"
+  ],
+  "test_ids": [
+    "GX01",
+    "GX02",
+    "MT03",
+    "MT04",
+    "SX01",
+    "SX03"
+  ],
+  "screen_budget": 2,
+  "final_budget": 1,
+  "inputs": {
+    "cohort_audit\\cohort.csv": "0cf835e625e03441f5e75667dd337466144f5705e5bdafff1c1bd93290403276",
+    "cohort_audit\\pairs.csv": "72df1057e514bcc76166d31560d3d276db9b90eecb23ef84c127a10da1e1b521",
+    "ml_pilot\\manifest.json": "c8e691938fa993c759b869960f9e8eeb1e552ad5ad9eedfb217cf40def6f2e9b",
+    "ml_pilot\\split.csv": "6c85001d7957fd73c295218f773733ee671855006e20ef51f8ddf4e339b606b9",
+    "ml_pilot\\rankings.csv": "90c7b79fed1068e66b0036fb7d8d73148024bbdbfabbcb4cbc273a1cbebd076a"
+  },
+  "limitations": "Offline warm filesystem cache, local snapshot reads, metadata feature computation, RF inference, source hash and parsing plus both token/AST representations per segment (shared preparation for each comparator), ranking. No network acquisition, segment localization, training feature extraction or labeling in timed paths. Model fitting reported separately. Per-anchor feature preparation reused within anchor only; no cross-anchor caching. Directed comparisons, one exploratory split, no tuning. Final top-one fixed for both methods; not a calibrated classifier."
+}

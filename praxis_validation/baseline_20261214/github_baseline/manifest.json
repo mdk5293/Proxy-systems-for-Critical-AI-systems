@@ -1,0 +1,45 @@
+{
+  "started_utc": "2026-12-14T22:29:16.452434+00:00",
+  "queries": [
+    {
+      "anchor": "GX01",
+      "repo": "NitroBrain/gcd-calculator",
+      "query": "gcd calculator in:name,description language:Python is:public fork:false archived:false"
+    },
+    {
+      "anchor": "GX02",
+      "repo": "lapets/egcd",
+      "query": "egcd in:name,description language:Python is:public fork:false archived:false"
+    },
+    {
+      "anchor": "MT03",
+      "repo": "LemonPi/python_binary_search",
+      "query": "binary search in:name,description language:Python is:public fork:false archived:false"
+    },
+    {
+      "anchor": "MT04",
+      "repo": "gitPygun/BinarySearch",
+      "query": "binary search in:name,description language:Python is:public fork:false archived:false"
+    },
+    {
+      "anchor": "SX01",
+      "repo": "LucasPilla/Sorting-Algorithms-Visualizer",
+      "query": "sorting algorithms visualizer in:name,description language:Python is:public fork:false archived:false"
+    },
+    {
+      "anchor": "SX03",
+      "repo": "cortesi/sortvis",
+      "query": "sortvis in:name,description language:Python is:public fork:false archived:false"
+    }
+  ],
+  "page_size": 100,
+  "page": 1,
+  "ranking": "GitHub default best match; anchor-name tokens only; no functional labels used in query",
+  "budget": 2,
+  "inputs": {
+    "cohort_audit\\cohort.csv": "0cf835e625e03441f5e75667dd337466144f5705e5bdafff1c1bd93290403276",
+    "ml_pilot\\split.csv": "6c85001d7957fd73c295218f773733ee671855006e20ef51f8ddf4e339b606b9",
+    "ml_pilot\\manifest.json": "c8e691938fa993c759b869960f9e8eeb1e552ad5ad9eedfb217cf40def6f2e9b"
+  },
+  "limitations": "Live search, not frozen metadata. Restricted ranking filters returned results to the fixed test cohort; missing hits are not filled. Unknown global hits are not negatives. Different search budget from exhaustive cohort methods."
+}

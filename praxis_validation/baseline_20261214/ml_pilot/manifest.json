@@ -1,0 +1,39 @@
+{
+  "python": "3.12.10",
+  "sklearn": "1.10.0",
+  "numpy": "2.3.4",
+  "features": [
+    "topic_jaccard",
+    "lexical_jaccard",
+    "language_match",
+    "star_similarity",
+    "recency_similarity",
+    "subdomain_match",
+    "both_topics_empty"
+  ],
+  "retained_features": [
+    "topic_jaccard",
+    "lexical_jaccard",
+    "star_similarity",
+    "recency_similarity",
+    "both_topics_empty"
+  ],
+  "train_pairs": 15,
+  "test_pairs": 15,
+  "train_positive": 3,
+  "test_positive": 3,
+  "cross_partition_pairs_omitted": 36,
+  "budget": 2,
+  "random_expected": {
+    "precision": 0.2,
+    "recall": 0.4,
+    "f1": 0.26666666666666666,
+    "specificity": 0.6,
+    "candidate_reduction": 0.6
+  },
+  "inputs": {
+    "cohort.csv": "0cf835e625e03441f5e75667dd337466144f5705e5bdafff1c1bd93290403276",
+    "pairs.csv": "72df1057e514bcc76166d31560d3d276db9b90eecb23ef84c127a10da1e1b521"
+  },
+  "limitations": "Single exploratory split; no validation partition, no hyperparameter tuning, no operational retrieval or end-to-end timing. Static groups provisional. Token/AST are ranking controls only."
+}

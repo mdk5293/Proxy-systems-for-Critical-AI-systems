@@ -1,0 +1,104 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "contracts_sha256": "ce88899c47ba82b4c87241937c14d83fcc721e4ade3e38af0bdec8b88bcecb55",
+  "results": [
+    {
+      "segment_id": "MT01",
+      "repo": "rogercoding/Binary-Search",
+      "identity": 906314319,
+      "commit": "3984fec4b4bc4d565336e774d194f215b4bb4fcb",
+      "license": "MIT",
+      "contract": "membership",
+      "path": "Binarysearch.py",
+      "sha256": "dd8be63faa2b4aeac5e2291a7fbcbcad12f10b80155212488930e43130398d80",
+      "file": "906314319_1.source.txt",
+      "functions": [
+        "binary_search"
+      ],
+      "adapter": "index",
+      "passed": 105,
+      "total": 105,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "MT02",
+      "repo": "anshumansinha3301/Alt-Binary-Search-Python",
+      "identity": 767459402,
+      "commit": "843f24056a8ed3158dab1e8084ffa4cf669a076b",
+      "license": "Apache-2.0",
+      "contract": "membership",
+      "path": "Alt_Binary_Search.py",
+      "sha256": "472686d8010173473f7177372c8029b138b735a5cd3901ba8f2362363b389530",
+      "file": "767459402_1.source.txt",
+      "functions": [
+        "bsearch_alt"
+      ],
+      "adapter": "reverse",
+      "passed": 102,
+      "total": 105,
+      "errors": 3,
+      "status": "contract_failed"
+    },
+    {
+      "segment_id": "MT03",
+      "repo": "LemonPi/python_binary_search",
+      "identity": 144064552,
+      "commit": "1acc564185efa9c3557aea5a31988d563bada101",
+      "license": "MIT",
+      "contract": "membership",
+      "path": "binary_search/__init__.py",
+      "sha256": "a7f2bf9e73f4345d740312a1fa071425b5241a1809d5277052cf7da7fdf492d3",
+      "file": "144064552_1.source.txt",
+      "functions": [
+        "_identity",
+        "SearchStop",
+        "search"
+      ],
+      "adapter": "lower",
+      "passed": 105,
+      "total": 105,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "MT04",
+      "repo": "gitPygun/BinarySearch",
+      "identity": 419393449,
+      "commit": "598fc1d9754a7f43ad843a1d4cc7f81cd5e64b75",
+      "license": "MIT",
+      "contract": "membership",
+      "path": "binarySearch.py",
+      "sha256": "856d86aa1ebb7b0c2e4df6419396b34b5ed8b2cd8f40b438acd7eedf70c000d1",
+      "file": "419393449_1.source.txt",
+      "functions": [
+        "binarySearch"
+      ],
+      "adapter": "recursive",
+      "passed": 105,
+      "total": 105,
+      "errors": 0,
+      "status": "contract_pass"
+    },
+    {
+      "segment_id": "ST01",
+      "repo": "YifeiLong/Merge-Sort",
+      "identity": 724135018,
+      "commit": "1df7881759a78868625be303f1bfba98651dd1ee",
+      "license": "MIT",
+      "contract": "sorting",
+      "path": "src/merge_sort.py",
+      "sha256": "637bdf6121aa554b16ec09f2a83921cfecff7cecd9d55778a7bd4cce30fd6aea",
+      "file": "724135018_1.source.txt",
+      "functions": [
+        "merge",
+        "merge_sort"
+      ],
+      "adapter": "sort",
+      "passed": 107,
+      "total": 107,
+      "errors": 0,
+      "status": "contract_pass"
+    }
+  ]
+}
